@@ -207,7 +207,7 @@ export const currentSponsors: Sponsor[] = [
   {
     // No website to link to.
     name: 'Anubhav Rabbani Investment Firm',
-    tier: 'Gold',
+    tier: 'Diamond',
     logo: 'anubhavrabbani',
     gave: 'Monetary support',
   },
