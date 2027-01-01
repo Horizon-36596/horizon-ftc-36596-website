@@ -219,6 +219,12 @@ export const currentSponsors: Sponsor[] = [
     gave: 'FTC SIM Argosy Rookie Team Grant',
   },
   {
+    // No website found to link to.
+    name: 'Austin Family Foundation',
+    tier: 'Gold',
+    gave: 'Monetary support',
+  },
+  {
     name: 'Tektite',
     tier: 'Bronze',
     logo: 'tektite',
@@ -253,6 +259,20 @@ export const currentSponsors: Sponsor[] = [
     logo: 'rmfg',
     href: 'https://www.rmfg.com',
     gave: 'Custom parts credit',
+  },
+  {
+    name: 'iFixit',
+    tier: 'Bronze',
+    logo: 'ifixit',
+    href: 'https://www.ifixit.com/',
+    gave: 'Kits',
+  },
+  {
+    name: 'Team 1540, The Flaming Chickens',
+    tier: 'Bronze',
+    logo: 'team1540',
+    href: 'https://www.team1540.org/',
+    gave: 'Machining',
   },
   {
     name: 'Ascentec',
