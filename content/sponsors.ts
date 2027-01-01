@@ -263,14 +263,16 @@ export const currentSponsors: Sponsor[] = [
   {
     name: 'iFixit',
     tier: 'Bronze',
+    logo: 'ifixit',
     href: 'https://www.ifixit.com/',
-    gave: 'Monetary support',
+    gave: 'Kits',
   },
   {
     name: 'Team 1540, The Flaming Chickens',
     tier: 'Bronze',
+    logo: 'team1540',
     href: 'https://www.team1540.org/',
-    gave: 'Monetary support',
+    gave: 'Machining',
   },
   {
     name: 'Ascentec',
