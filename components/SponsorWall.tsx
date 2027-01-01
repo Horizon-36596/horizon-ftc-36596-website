@@ -33,9 +33,12 @@ function LogoTile({ sponsor }: { sponsor: Sponsor }) {
         </span>
       )}
 
-      <span className="mt-5 block text-[0.9375rem] text-haze-100">
-        {sponsor.name}
-      </span>
+      {/* Without a logo the name above is already the caption. */}
+      {sponsor.logo ? (
+        <span className="mt-5 block text-[0.9375rem] text-haze-100">
+          {sponsor.name}
+        </span>
+      ) : null}
       <span className="mt-1 flex items-center justify-center gap-1 font-prose text-[0.9375rem] leading-snug text-haze-400">
         {sponsor.gave}
         {sponsor.href ? (
