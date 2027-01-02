@@ -98,6 +98,12 @@ export const members: Member[] = [
     // No photo: team instruction 2026-09-19 was to leave his card on the
     // designed initial-letter placeholder rather than wait on a photo.
   },
+  {
+    name: 'Alvin',
+    role: 'Lead Drive / Builder',
+    // <!-- PLACEHOLDER: formerTeam and experience, still needed from the team. -->
+    photo: '/team/alvin.webp',
+  },
 ];
 
 /**
