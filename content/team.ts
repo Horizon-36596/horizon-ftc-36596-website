@@ -92,11 +92,10 @@ export const members: Member[] = [
   },
   {
     name: 'Preetham',
-    role: 'Programming',
+    role: 'Builder',
     experience: 'First year in FIRST',
     // No formerTeam: he confirmed "No experience beforehand" (2026-09-06).
-    // No photo: team instruction 2026-09-19 was to leave his card on the
-    // designed initial-letter placeholder rather than wait on a photo.
+    photo: '/team/preetham.webp',
   },
   {
     name: 'Jairo',
