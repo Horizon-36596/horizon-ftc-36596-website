@@ -219,9 +219,10 @@ export const currentSponsors: Sponsor[] = [
     gave: 'FTC SIM Argosy Rookie Team Grant',
   },
   {
-    // No website found to link to.
     name: 'Austin Family Foundation',
     tier: 'Gold',
+    logo: 'austinfamily',
+    href: 'https://austinfamilyfoundation.com/',
     gave: 'Monetary support',
   },
   {
