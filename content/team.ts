@@ -106,6 +106,12 @@ export const members: Member[] = [
     // No photo yet: the team is getting a new one (2026-11-05). Add
     // photo: '/team/jairo.webp' once it arrives.
   },
+  {
+    name: 'Alvin',
+    role: 'Lead Drive / Builder',
+    // <!-- PLACEHOLDER: formerTeam and experience, still needed from the team. -->
+    photo: '/team/alvin.webp',
+  },
 ];
 
 /**
