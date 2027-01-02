@@ -109,7 +109,8 @@ export const members: Member[] = [
   {
     name: 'Alvin',
     role: 'Lead Drive / Builder',
-    // <!-- PLACEHOLDER: formerTeam and experience, still needed from the team. -->
+    experience: 'Second year in FIRST',
+    // <!-- PLACEHOLDER: Alvin's prior FTC team, if there is one. -->
     photo: '/team/alvin.webp',
   },
 ];
