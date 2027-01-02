@@ -83,6 +83,16 @@ against that limit.
 
 ### Step 1 — Clean up in-flight PRs first
 
+> **While GitHub Actions is billing-locked** (since 2026-11-03), CI cannot start
+> and every PR shows red with "The job was not started because your account is
+> locked due to a billing issue." For that failure only, a passing local
+> `pnpm verify` on the PR branch's latest commit counts as CI green: run it,
+> post "Local `pnpm verify` passed on <sha> (CI billing-locked)" on the PR, then
+> apply the rules below as if CI were green. Any other CI failure, or a local
+> verify that fails, is still red. Owner's decision, 2026-12-13. After merging,
+> publish with `pnpm publish:pages` (see `CLAUDE.md`). Remove this note when the
+> lock is lifted.
+
 Read `docs/BACKLOG.md`. For every item under "In progress," check the linked PR:
 
 - **Already merged** → move the BACKLOG item to "Done." Commit directly to `main`.
@@ -168,7 +178,8 @@ preview URL if available.
 
 - Never `git push --force` to any branch, especially `main`.
 - Never amend or rebase commits already on `main`.
-- Never merge a PR with red or pending CI.
+- Never merge a PR with red or pending CI. (While Actions is billing-locked, a
+  passing local `pnpm verify` stands in for CI; see the note in Step 1.)
 - Never bypass branch protection.
 - Never run destructive/irreversible data operations (dropping tables, deleting
   data without a narrow filter) against any real datastore.
